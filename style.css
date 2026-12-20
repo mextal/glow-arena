@@ -1,0 +1,199 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080b18;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.top {
+  height: 65px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #202747;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo span, .menu-logo span {
+  color: #00eaff;
+}
+
+.status {
+  color: #42ffad;
+  font-size: 12px;
+}
+
+main {
+  padding: 20px 10px;
+}
+
+main h1 {
+  font-size: 26px;
+  letter-spacing: 5px;
+  margin-bottom: 5px;
+}
+
+.subtitle, .hint {
+  color: #929bbd;
+  font-size: 13px;
+}
+
+#game {
+  width: min(94vw, 800px);
+  margin: 20px auto;
+  overflow: hidden;
+  border: 1px solid #174b75;
+  border-radius: 18px;
+  box-shadow: 0 0 35px #00d9ff22;
+}
+
+#game canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.menu-screen, .info-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background:
+    radial-gradient(ellipse at 50% 35%, #12365c 0%, #080b18 65%);
+}
+
+.menu-card, .info-card {
+  width: min(100%, 390px);
+  padding: 30px 24px;
+  border: 1px solid #17618a;
+  border-radius: 24px;
+  background: #0c1428ee;
+  box-shadow: 0 0 45px #00dfff22;
+}
+
+.menu-logo {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+.menu-subtitle {
+  color: #8d9fbd;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-top: 8px;
+}
+
+.avatar {
+  width: 75px;
+  height: 75px;
+  margin: 25px auto 10px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #00eaff;
+  border-radius: 50%;
+  background: #102b46;
+  box-shadow: 0 0 25px #00eaff55;
+  font-size: 35px;
+}
+
+.menu-card h2 {
+  font-size: 18px;
+  letter-spacing: 3px;
+  margin-bottom: 5px;
+}
+
+.player-level {
+  color: #899bb9;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+button {
+  width: 100%;
+  min-height: 48px;
+  margin: 6px 0;
+  border-radius: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+.main-button {
+  border: none;
+  color: #04111e;
+  background: linear-gradient(90deg, #00eaff, #65f6ff);
+  box-shadow: 0 0 22px #00dfff44;
+}
+
+.secondary-button {
+  border: 1px solid #245477;
+  color: white;
+  background: #111d35;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.menu-footer {
+  color: #61728f;
+  font-size: 10px;
+  margin-top: 22px;
+  letter-spacing: 2px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.menu-toggle {
+  display: none;
+  width: auto;
+  padding: 0 20px;
+  color: white;
+  border: 1px solid #245477;
+  background: #111d35;
+}
+
+.info-card h2 {
+  letter-spacing: 3px;
+  color: #00eaff;
+}
+
+#infoContent {
+  color: #c6d5ed;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+@media (max-width: 500px) {
+  .top {
+    height: 55px;
+  }
+
+  main h1 {
+    font-size: 21px;
+  }
+
+  .menu-card, .info-card {
+    padding: 25px 18px;
+  }
+}

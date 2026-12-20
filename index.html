@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow Arena</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div class="top">
+    <div class="logo">GLOW <span>ARENA</span></div>
+    <div class="status">● ONLINE</div>
+  </div>
+
+  <main>
+    <h1>NEON HOCKEY</h1>
+    <p class="subtitle">Твоя арена. Твои правила.</p>
+    <div id="game"></div>
+    <button id="menuToggle" class="menu-toggle">☰ МЕНЮ</button>
+    <p class="hint">Управляй ракеткой мышью или пальцем</p>
+  </main>
+
+  <section id="menuScreen" class="menu-screen">
+    <div class="menu-card">
+      <div class="menu-logo">GLOW <span>ARENA</span></div>
+      <p class="menu-subtitle">NEON AIR HOCKEY</p>
+
+      <div class="avatar">⚡</div>
+      <h2>ИГРОК</h2>
+      <p class="player-level">НОВИЧОК · УРОВЕНЬ 1</p>
+
+      <button id="playButton" class="main-button">ИГРАТЬ</button>
+      <button id="profileButton" class="secondary-button">МОЙ ПРОФИЛЬ</button>
+      <button id="statsButton" class="secondary-button">СТАТИСТИКА</button>
+      <button id="friendsButton" class="secondary-button">ДРУЗЬЯ</button>
+
+      <p class="menu-footer">GLOW ARENA · VERSION 0.1</p>
+    </div>
+  </section>
+
+  <section id="infoScreen" class="info-screen hidden">
+    <div class="info-card">
+      <h2 id="infoTitle">ПРОФИЛЬ</h2>
+      <div id="infoContent"></div>
+      <button id="backButton" class="main-button">НАЗАД</button>
+    </div>
+  </section>
+
+  <script type="module" src="/game.js"></script>
+</body>
+</html>
